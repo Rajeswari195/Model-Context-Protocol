@@ -17,8 +17,7 @@ FastMCP Server (meals_server.py)
        ▼
 Structured JSON Cards & Ingredient Lists
 
-**Key Design & Engineering Highlights
-**
+## Key Design & Engineering Highlights:
 
 - Bounded Result Payloads: Enforces limit clamping (1 to 25 results) and returns lightweight summary cards (id, name, area, category, thumb) to minimize LLM context-window overhead before fetching full recipe instructions.
 
@@ -26,7 +25,7 @@ Structured JSON Cards & Ingredient Lists
 
 - Resilient Error Handling & Logging: Implements a centralized fetch_meals_data wrapper with 10-second request timeouts, HTTP status validation, null-payload handling (meals: null), and stderr structured logging so stdout remains clean for stdio MCP transport.
 
-**Local Setup & Claude Desktop Configuration**
+## Local Setup & Claude Desktop Configuration
 
 Install dependencies:
 
